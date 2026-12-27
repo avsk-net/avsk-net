@@ -1,18 +1,19 @@
 # Avishek Kar
 
-**Senior System Engineer · Linux & VPN Infrastructure · Automation & Reliability · Platform Engineering / SRE**
+**Senior System Engineer · Linux & Cloud Infrastructure · VPN, Automation & Reliability · Platform Engineering / SRE**
 
 Since 2022 I've worked on production Linux infrastructure at Kolpolok Limited (Symlex VPN), starting in support and
-growing into a senior systems role on a multi-region, multi-protocol VPN fleet. I'm extending that operational experience
-into platform engineering through reproducible infrastructure, safer deployment workflows, tested alerting and
-failure-recovery exercises.
+growing into a senior systems role on a multi-region, multi-protocol VPN fleet. I'm building on that operational experience
+through reproducible infrastructure, safer deployment workflows, tested alerting and failure-recovery exercises as I move
+deeper into platform engineering.
 
 ## Production experience
 
 - **Fleet operations:** provisioning, OS upgrades, capacity, incident response and root-cause analysis across many
-  hosting providers.
-- **Installer automation:** co-developed the installers that deploy OpenVPN, ocserv, WireGuard, sing-box and FreeRADIUS,
-  and kept them working through breaking changes in new Ubuntu releases.
+  cloud and hosting providers.
+- **Installer automation:** co-developed and maintained automated installers for OpenConnect (ocserv), OpenVPN, WireGuard and
+  FreeRADIUS, keeping them working across new Ubuntu, CentOS Stream and Rocky Linux releases. Also wrote a custom
+  multi-protocol sing-box installer.
 - **DNS filtering:** built the pipeline that compiles ad, tracker and malware blocklists and distributes them to VPN
   servers automatically.
 - **Fleet telemetry:** built a server-monitoring platform with Go agents, a Flask API and PostgreSQL/TimescaleDB.
@@ -44,7 +45,7 @@ signed release and a monitored deployment.
 | Production | |
 |---|---|
 | **Linux & infrastructure** | Ubuntu, CentOS Stream, Rocky Linux, provisioning, upgrades |
-| **VPN & networking** | ocserv, OpenVPN, WireGuard, sing-box, routing, firewalling |
+| **VPN & networking** | ocserv, OpenVPN, WireGuard, sing-box, V2Ray, routing, firewalling |
 | **DNS & security** | Unbound, dnsmasq, dnsdist, FreeRADIUS, Suricata |
 | **Automation & services** | Python, Go, Bash, PostgreSQL, Redis, Docker, Nginx |
 

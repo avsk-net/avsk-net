@@ -1,6 +1,6 @@
 # Avishek Kar
 
-**Senior System Engineer · Linux & Cloud Infrastructure · VPN, Automation & Reliability · Platform Engineering / SRE**
+**Senior System Engineer · Linux & Cloud Infrastructure · Automation & Reliability · Platform Engineering / SRE**
 
 Since 2022 I've worked on production Linux infrastructure at Kolpolok Limited (Symlex VPN), starting in support and
 growing into a senior systems role on a multi-region, multi-protocol VPN fleet. I'm building on that operational experience
